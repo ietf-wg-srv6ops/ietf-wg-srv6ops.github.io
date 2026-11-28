@@ -8,15 +8,18 @@ The SRv6OPS Working Group at the IETF addresses the operational and deployment a
 
 ## 🏛️ Next Meeting
 
-The next hybrid SRv6OPS WG session will be at [IETF 127](https://www.ietf.org/meeting/127/) in San Francisco from Nov 14-20.
+The next hybrid SRv6OPS WG session will be at [IETF 128](https://www.ietf.org/meeting/128/) in Kuala Lumpur from Mar 6-12, 2027.
 
 📢 **Are you an operator deploying SRv6? We’d love to hear from you!** 
-Reach out to the [chairs](mailto:srv6ops-chairs@ietf.org) if you’re interested in sharing your operational experience at a SRv6OPS Working Group session.
+Reach out to the [chairs](mailto:srv6ops-chairs@ietf.org) if you’re interested in sharing your operational experience at an SRv6OPS Working Group session.
 
 ## 📂 Operator Presentations
 
 | ⚙️ Operator    | 🎙️ Speaker        | 🎥 Video | 📄 Slide | 📅 IETF |
 |----------------|-------------------|----------|----------|----------|
+| OpenAI | Mark Handley | [▶️ Watch](https://youtu.be/hHcPOklRq1Y?t=432) | [📄 PDF](https://datatracker.ietf.org/meeting/127/materials/slides-127-srv6ops-21-resilient-ai-supercomputer-networking-using-mrc-and-srv6-01)|[IETF127](https://datatracker.ietf.org/meeting/127/session/srv6ops)|
+| Meta | Jasmeet Bagga | [▶️ Watch](https://youtu.be/hHcPOklRq1Y?t=1628) | [📄 PDF](https://datatracker.ietf.org/meeting/127/materials/slides-127-srv6ops-22-srv6-powered-backbone-networks-00)|[IETF127](https://datatracker.ietf.org/meeting/127/session/srv6ops)|
+| Microsoft | Abhishek Dosi | [▶️ Watch](https://youtu.be/hHcPOklRq1Y?t=2636) | [📄 PDF](https://datatracker.ietf.org/meeting/127/materials/slides-127-srv6ops-23-srv6-for-ai-backend-01)|[IETF127](https://datatracker.ietf.org/meeting/127/session/srv6ops)|
 | Rakuten Mobile | Akash Agrawal | [▶️ Watch](https://youtu.be/QmQ8VO5ldKA?si=7wX5HBRrGFsevI-4&t=2177) | [📄 PDF](https://datatracker.ietf.org/meeting/120/materials/slides-120-srv6ops-23-rakuten-srv6-deployment-case-study-00)| [IETF120](https://datatracker.ietf.org/meeting/120/session/srv6ops)|
 | Deutsche Telekom | Nicolai Leymann | [▶️ Watch](https://youtu.be/kxTId7do_y4?si=De2aHVk6lyfmq9Qb&t=288) | [📄 PDF](https://datatracker.ietf.org/meeting/126/materials/slides-126-srv6ops-21-dt-road-towards-srv6-00)|[IETF126](https://datatracker.ietf.org/meeting/126/session/srv6ops)|
 | | Nils Warnke | [▶️ Watch](https://youtu.be/HsoGR_8m2UM?si=dixBSEsIdNUkp-RV&t=476) | [📄 PDF](https://datatracker.ietf.org/meeting/123/materials/slides-123-srv6ops-21-advancing-deutsche-telekoms-traffic-engineering-for-srv6-01.pdf)|[IETF123](https://datatracker.ietf.org/meeting/123/session/srv6ops)|
@@ -58,7 +61,7 @@ Reach out to the [chairs](mailto:srv6ops-chairs@ietf.org) if you’re interested
 - 🧪 [I-Ds in Progress](https://datatracker.ietf.org/group/srv6ops/documents/)
 - 📝 [Past Meeting Materials: Agenda, Minutes, & Slides](https://datatracker.ietf.org/group/srv6ops/meetings/)
 - 📚 [Wiki](https://wiki.ietf.org/en/group/srv6ops)
-- 💻 [GitHub](https://github.com/ietf-wg-srv6ops)
+- 💻 [GitHub](https://github.com/ietf-wg-srv6ops/ietf-wg-srv6ops.github.io)
 - ⚙️ [Copy of Whitepaper on Compressed SRv6 Deployment and Operations](https://raw.githubusercontent.com/ietf-wg-srv6ops/ietf-wg-srv6ops.github.io/main/assets/Copy%20of%20Compressed%20SRv6%20Deployment%20and%20Operations%20White%20Paper.pdf)
 
 
